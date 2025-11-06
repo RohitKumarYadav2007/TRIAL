@@ -1,0 +1,28 @@
+*{
+    font-family: 'Courier New';
+}
+h1{
+    color: #1b74e4 ;
+}
+h1
+{
+    background-color: burlywood !important;
+}
+h1
+{
+    background-color: red ;
+}
+#searchbtn{
+    background-color: black;
+    color: white;
+}
+.userbtn{
+    background-color: aqua;
+}
+/* inhehritance in css  */
+div{
+    background-color: blue;
+}
+button{
+    background-color: inherit;
+}

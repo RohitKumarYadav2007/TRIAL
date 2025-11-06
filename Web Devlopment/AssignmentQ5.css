@@ -1,0 +1,41 @@
+/* Q1 */
+#maintopic{
+    color: blue;
+}
+/* Q2 */
+*{
+    text-align: center;
+}
+/* Q3 */
+h1,h3,h5{
+    font-family: georgia;
+}
+/* Q4 */
+p{
+    color: white;
+    background-color: cornflowerblue;
+}
+/* Q5 */
+div>button{
+    color: azure;
+    background-color: purple;
+}
+/* Q6 */
+button:hover{
+    color: blue;
+    background-color: yellow;
+}
+/* Q7 */
+p:nth-of-type(2n+1){
+    color: yellow;
+}
+/* Q8 */
+h1::first-letter{
+    color: red;
+}
+/* Q9 */
+#yes:checked+label{
+    color: darkgreen;
+}
+/* Q10 */
+/* Ans: #maincontent>div.main>.main>h1 */

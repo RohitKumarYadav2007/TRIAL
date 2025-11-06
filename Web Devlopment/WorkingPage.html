@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revision Body</title>
+    <link rel="stylesheet" href="WorkingPage.css">
+</head>
+<body>
+    <header>
+        <div>
+            <h1>Let's Revise</h1>
+        </div>
+    </header>
+    <main>
+        <!-- <label for="RTN">Revise Through Notes</label>
+            <select name="RTN" id="RTN">
+                <option value="Short Notes">Short Notes</option>
+                <option value="Full Notes">Full Notes</option>
+            </select> -->
+        <!-- <div>
+            <button id="RTN">Revise Through Notes</button>
+            <div id="RTNI">
+                <button class="Notes">Short Notes</button>
+                <button class="Notes">Full Notes</button>
+            </div>
+        </div>
+        <div>
+            <button id="RTQ">Revise Through Question</button>
+            <div id="RTQI">
+                <button class="Question">Concept Based Problems</button>
+                <button class="Question">Important Problems</button>
+            </div>
+        </div> -->
+    <div class="button-row">
+    <div>
+      <button class="main-button" onclick="toggleNotes()">Revise Through Notes</button>
+      <div id="notesMenu" class="submenu hidden">
+        <button class="sub-button">Short Notes</button>
+        <button class="sub-button">Full Notes</button>
+      </div>
+    </div>
+
+    <div>
+      <button class="main-button question" onclick="toggleQuestions()">Revise Through Question</button>
+      <div id="questionMenu" class="submenu hidden">
+        <button class="sub-button">Concept Based Problems</button>
+        <button class="sub-button">Important Problems</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleNotes() {
+      document.getElementById('notesMenu').classList.toggle('hidden');
+      document.getElementById('questionMenu').classList.add('hidden');
+    }
+
+    function toggleQuestions() {
+      document.getElementById('questionMenu').classList.toggle('hidden');
+      document.getElementById('notesMenu').classList.add('hidden');
+    }
+  </script>
+    <footer>
+        <div>
+            <h1>Thank You</h1>
+        </div>
+    </footer>
+</body>
+</html>

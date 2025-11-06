@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML-Level 3</title>
+</head>
+<body>
+    <!-- tables in html -->
+    <!-- if you add border in webpage without proper css use code <table border="Whether you write something in it or not, it is the same thing, it does not get any color "> -->
+    <table >
+        <caption>Food Menu</caption>
+        <tr>
+            <th>ITEM</th>
+            <th>Price</th>
+        </tr>
+        <tr>
+            <td>Frooti</td>
+            <td>10</td>
+        </tr>
+        <tr>
+            <td>Chips</td>
+            <td>15</td>
+        </tr>
+        <tr>
+            <td>biscuit</td>
+            <td>20</td>
+        </tr>
+    </table>
+    <hr>
+    <!-- Semantic in Tables -->
+     <table border="black">
+        <caption>Jee Main Result</caption>
+        <thead>
+            <tr>
+            <th>Subject</th>
+            <th>percentile </th>
+        </tr>
+        </thead>
+        <tbody>
+            <tr>
+            <td>Maths</td>
+            <td>87.17</td>
+        </tr>
+        <tr>
+            <td>Physics</td>
+            <td>95.08</td>
+        </tr>
+        <tr>
+            <td>Chemistry</td>
+            <td>99.02</td>
+        </tr>
+        </tbody>
+        <tfoot>
+            <td>Total</td>
+            <td>96.88</td>
+        </tfoot>
+    </table>
+    <hr>
+    <!-- colspan & Rowspan Attributes -->
+    <table border="">
+        <caption><b>International Food Menu</b></caption>
+        <thead>
+            <tr>
+            <th rowspan="2">Item</th>
+            <th colspan="2">price </th>
+            </tr>
+            <tr>
+                <th>INR</th>
+                <th>USD</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+            <td>Frooti</td>
+            <td>10</td>
+            <td>0.14</td>
+        </tr>
+        <tr>
+            <td>Samosa</td>
+            <td>12</td>
+            <td>0.17</td>
+        </tr>
+        <tr>
+            <td>Chips</td>
+            <td>20</td>
+            <td>0.28</td>
+        </tr>
+        </tbody>
+    </table> 
+    <hr>
+    <h1><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input">For more details about form type Attributes</a></h1>
+    <!-- Forms and its elements -->
+     <form action="/action">
+        <p>Write your name</p>
+        <input type="text">
+        <p>Write your phone number</p>
+        <input type="number">
+        <p>Set password</p>
+        <input type="password">
+        <p>Date of birth</p>
+        <input type="date">
+     </form>
+     <hr>
+    <!-- placeholders and labels -->
+    <label >
+        Enter the Username:
+        <input type="text" placeholder="Username">
+    </label>
+    <hr>
+    <!-- label classical approach -->
+    <label for="password">Enter your password:</label>
+    <input type="password" id="password" placeholder="Enter the password">
+    <hr>
+    <!-- Radio button,checkbox,Range,Dropdown and text area -->
+    <form action="output server">
+        <div>
+            <h4>select your subjects</h4>
+            <input type="checkbox" name="sub" id="mathematics" value="math">
+            <label for="mathematics">mathematics</label>
+            <input type="checkbox" name="sub" id="physics" value="phy">
+            <label for="physics">physics</label>
+            <input type="checkbox" name="sub" id="chemistry" value="che">
+            <label for="chemistry">chemistry</label>
+        </div>
+        <div>
+            <h4>select your gender</h4>
+            <input type="radio" name="gender" id="Male" value="M">
+            <label for="Male">Male</label>
+            <input type="radio" name="gender" id="Female" value="F">
+            <label for="Female">Female</label>
+        </div>
+        <div>
+            <h4>select your volume</h4>
+            <label for="volume">volume</label>
+            <input type="range" min="0" max="100" name="vol" step="10" value="20">
+        </div>
+        <div>
+            <h4>select your profession</h4>
+            <select name="profession" id="profession">
+                <option value="student">student</option>
+                <option value="Teacher">Teacher</option>
+            </select>
+        </div>
+        <div>
+            <label for="feedback">please provide your valuable feedback:</label>
+            <textarea name="feedback" id="feedback" rows="5" cols="100" placeholder="give feedback here"></textarea>
+        </div>
+        <button type="submit">submit</button>
+        <button type="reset">reset</button>
+    </form>
+</body>
+</html>

@@ -1,0 +1,27 @@
+#outer{
+    height: 320px;
+    width: 120px;
+    padding: 10px;
+    background-color: black;
+}
+#red{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: red;
+}
+#yellow{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: yellow;
+}
+#green{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: green;
+}
+.singnal{
+    margin: 2px;
+}

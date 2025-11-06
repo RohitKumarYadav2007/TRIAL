@@ -1,0 +1,82 @@
+/* Part 1 Grid */
+/* #outer{
+    height: 600px;
+    width: 600px;
+    border: 2px solid black;
+    background-color: yellow;
+    display: grid;
+    /* by default grid  set to be colume */
+    /* grid-template-columns: 100px 100px 100px;
+}
+.inner{
+    height: 60px;
+    width: 60px;
+    border: 2px solid black;
+    background-color: blue;
+
+} */
+/* Part 2 Animation */
+ /* #Anitrail{
+    height: 200px;
+    width: 200px;
+    text-align: center;
+    background-color: fuchsia;
+    border: 2px solid black;
+    padding-top: 100px;
+    animation: Aniexp1 5s linear 1s infinite normal,Aniexp2 5s ease-in-out 2s infinite normal;
+}  */
+/* when use two different animation in one time on same div do not write animation separately for both*/
+/* Anitrail= Animation Trail & Aniexp= Animation experiment */
+/* @keyframes Aniexp1 {
+    from{
+        font-size: 20px;
+    }
+    to{
+        font-size: 80px;
+    }
+}
+@keyframes Aniexp2 {
+    0%{
+        background-color: red;
+    }
+    25%{
+        background-color: yellow;
+    }
+    50%{
+        background-color: blue;
+    }
+    75%{
+        background-color: green;
+    }
+    100%{
+        background-color: whitesmoke;
+    }
+} 
+@media (min-width:400px ) and (max-width:600px ){
+    #Anitrail{
+        background-color: darkcyan;
+    }
+}*/
+.Box{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    padding-top: 100px;
+    text-align: center;
+}
+.one{
+    background-color: red;
+    position: relative;
+    z-index: 2;
+}
+.two{
+    background-color: green;
+    position: relative;
+    bottom: 50px;
+    z-index: 1;
+}
+.three{
+    background-color: blue;
+    position: relative;
+    z-index: 5;
+}

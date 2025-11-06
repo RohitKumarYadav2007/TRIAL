@@ -1,0 +1,37 @@
+/* Q1 */
+#outer{
+    height: 400px;
+    width: 400px;   
+    border: 2px solid rgb(33, 216, 230);
+    border-radius: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.inner{
+    height: 100px;
+    width: 100px;   
+    background-color: gray;
+    border: 2px solid black;
+    font-size: 50px;
+    border-radius: 5px;
+    text-align: center;
+    margin: 10px auto;
+}
+/* Q2 */
+#Navouter{
+    height: 50px;
+    width: 900px;
+    background-color: pink;
+    border: 2px solid rgb(47, 143, 34);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+#Navinner{
+    height: 50px;
+    width: 80px;
+    font-size: 24px;
+}

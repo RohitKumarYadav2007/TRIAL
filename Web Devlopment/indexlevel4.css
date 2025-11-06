@@ -1,0 +1,133 @@
+/* #Transitionp1{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    border: 2px solid black;
+    transition: 5s 2s;
+}
+#Transitionp1:hover{
+    background-color: rgba(228, 9, 9, 0.842);
+    border-radius: 50%;
+}
+#Transitionp2{
+    height: 100px;
+    width: 100px;
+    background-color: rgba(9, 228, 56, 0.13);
+    border: 2px solid black;
+    margin: 0 auto;
+    margin-top: 10px;
+    transition: margin-top 5s ease-in-out 1s;
+}
+#Transitionp2:hover{
+    margin-top: 400px;
+    background-color: blue;
+} */
+ /* Transform Property */
+/* #transformp1{
+    height: 50px;
+    width: 200px;
+    text-align: center;
+    background-color: blue;
+    transform: rotate(45deg);
+    margin-top: 80px;
+}
+#transformp2{
+    height: 50px;
+    width: 200px;
+    text-align: center;
+    background-color: red;
+    transform: scale(0.5,2);
+    margin-top: 80px;
+}
+#transformp3{
+    height: 50px;
+    width: 200px;
+    text-align: center;
+    background-color: green;
+    transform: translate(50px,50px);
+    transform: translateX(50px);
+}
+#transformp4{
+    height: 50px;
+    width: 200px;
+    text-align: center;
+    background-color: blueviolet;
+    transform: skew(30deg);
+}
+/* you can use all transform property in one line */
+/* 
+#transformp5{
+    height: 50px;
+    width: 200px;
+    text-align: center;
+    background-color: pink;
+    transform: translate(500px,5px) rotate(45deg) skew(60deg) scale(2,2);
+} */
+/* part 3 */
+/* div{
+    height: 200px;
+    width: 200px;
+    margin: 10px auto;
+    background-color: red; 
+    box-shadow: 2px 2px 1px black;
+    background-image: url("bgimg.jpg");
+    background-size: cover;
+} */
+/* part-4 */
+/* .card{
+    display: inline-block;
+    height: 300px;
+    width: 200px;
+    border: 2px solid black;
+    margin: 10px;
+    border-radius: 2px ;
+    box-shadow: 0px 4px 8px black;
+    transition: 2s;
+}
+.desc{
+    padding: 0 2px 2px;
+}
+img{
+    width: 100%;
+}
+.card:hover{
+    box-shadow: 0px 8px 16px goldenrod;
+} */
+/* part 5 */
+div{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    text-align: center;
+    border: 2px solid black;
+    margin: 20px;
+    display: inline-block;
+}
+#Static{
+    background-color: yellow;
+    position: static;
+    top: 100px;
+    left: 100px;
+    color: red;
+}
+#Relative{
+    background-color: yellow;
+    position: relative;
+    top: 100px;
+    left: 100px;
+    color: red;
+}
+#Absolute{
+    background-color: yellow;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    color: red;
+}
+#Fixed{
+    background-color: yellow;
+    position: fixed;
+    top: 100px;
+    left: 100px;
+    color: red;
+}

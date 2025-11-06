@@ -1,0 +1,89 @@
+/*this is a universal selector
+*{
+    background-color: blue;
+    color: aliceblue;
+}*/
+/*this format using when multiple element selection and given same styling using element selector*/
+h1,h3{
+    font-family:'Times New Roman';
+}
+#myID{
+    background-color: aqua;
+}
+.AP{
+    background-color: black;
+    color: whitesmoke;
+}
+#sub,#res{
+    background-color: brown;
+    color: white;
+}/*this is a another way to same class element giving styling*/
+/*descendant selector ↓*/
+div p{
+    background-color: rgba(53, 9, 155, 0.788);
+    color: whitesmoke;
+}
+/*adjacent sibling combinator ↓*/
+p+h6{
+    background-color: crimson;
+    color: cornsilk;
+}
+/*child combinator ↓*/
+span>button{
+    background-color: gold;
+    color: black;
+}
+/*attribute selector ↓*/
+input[type]{
+    background-color: rgba(111, 182, 19, 0.658);
+}
+input[type="text"]{
+    color: azure;
+}
+input[type="password"]{
+    color:chocolate;
+}
+/*Practice Question */
+/*Method 1 ↓*/
+#myid1 p{
+    color: green;
+    background-color: white;
+}
+/*Method 2 ↓*/
+div[id="myid2"] p{
+    color: yellow;
+    background-color: white;
+}
+/*Learn Pseudo class */
+/*:hover ↓*/
+button:hover{
+    background-color: blue;
+    color: white;
+}
+/*:active ↓*/
+button:active{
+    background-color: blueviolet;
+    color: aquamarine;
+}
+/*:checked ↓*/
+input[type="radio"]:checked+label{
+    color: brown;
+    font-weight: bolder;
+}
+/* :nth-of-type */
+div.BB p:nth-of-type(n){
+    background-color: green;
+    color: white;
+}
+/* Pseudo element */
+div[id="myid2"]::first-letter{
+    color: red;
+    font-weight: lighter;
+}
+div[id="myid2"]::first-line{
+    text-decoration: overline;
+    
+}
+div[id="expi"]::selection{
+    background-color: burlywood;
+}

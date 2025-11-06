@@ -1,0 +1,8 @@
+#section{
+    font-size: 100px;
+}
+div{
+    /* font-size: 0.2em; */
+    /* solution of snowball effect */
+    font-size: 0.5rem; 
+}

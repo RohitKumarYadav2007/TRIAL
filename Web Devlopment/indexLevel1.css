@@ -1,0 +1,28 @@
+h1{
+    text-align: center;
+    font-weight: bold;
+}
+h2{
+    text-align: end;
+    font: 600;
+    text-decoration: double underline;
+}
+h3{
+    text-align: start;
+    font-weight: 100;
+    text-decoration: underline;
+}
+h4{
+    text-align: center;
+    font-weight: lighter;
+    color: red;
+    text-decoration: wavy;
+}
+p{
+    text-align: justify;
+    font-weight: 400;
+    text-decoration: none;
+}
+a{
+    text-decoration: none;
+}
